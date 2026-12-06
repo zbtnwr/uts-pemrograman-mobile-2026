@@ -1,17 +1,13 @@
-# uts_mobile_seminar_kampus
+# UJIAN TENGAH SEMESTER 
 
-A new Flutter project.
+## Soal 3
 
-## Getting Started
+Kode program nya berada pada **lib** dengan folder **SEMINAR**.
 
-This project is a starting point for a Flutter application.
+<img width="564" height="703" alt="Cuplikan layar 2026-12-06 165152" src="https://github.com/user-attachments/assets/9fe883dc-5ebc-499f-998d-abb853d12b68" />
 
-A few resources to get you started if this is your first Flutter project:
+## Soal 2
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Kode program nya berada pada **lib** dengan folder **lms_kampus**.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="594" height="707" alt="Cuplikan layar 2026-12-06 211109" src="https://github.com/user-attachments/assets/b625bc00-7860-4d2a-84b1-46a3875b040b" />
